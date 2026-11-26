@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review a fictional supplier invoice, trace two exceptions to their evidence, and export a payment review.">
+  <meta name="theme-color" content="#192237">
+  <title>AP Payment Review</title>
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAhElEQVR42mNkQAL3H/7/z0AFoCjPyAhjM1HbcHSzmKhtOLoljLQwHBmw4JMMDZlDlCGr16TglGOi1HBCalkocR0xDmFioDGguQUslIQxoeAbPD4gxqWjcTCC42Dgg4iUQo8kH5AS7vjU0rzCYUKuoKkNFOUZGZnQWwHUNBwlDqhpCbJZAAAJMvc27F6BAAAAAElFTkSuQmCC">
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="module" src="./src/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#case-title">Skip to the case</a>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span>AP Payment Review</div>
+      <div class="header-actions">
+        <span class="demo-label">Fictional case</span>
+        <button class="button tour-button" data-action="tour-start">Guided tour</button>
+      </div>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="case-intro" aria-labelledby="case-title">
+      <div>
+        <p class="eyebrow">ACCOUNTS PAYABLE / INVOICE REVIEW</p>
+        <h1 id="case-title" tabindex="-1">Can this invoice be paid?</h1>
+        <p class="subhead" id="case-subhead">Loading the sample invoice…</p>
+      </div>
+      <div id="decision" class="decision" hidden></div>
+    </section>
+    <noscript><p>Enable JavaScript to run the review demo. The sample is available as a JSON file.</p></noscript>
+    <p id="announcement" class="sr-only" role="status"></p>
+    <section id="workspace" hidden aria-label="Payment review workspace">
+      <section class="tour" id="tour" aria-label="Guided tour" hidden></section>
+      <dl class="metrics" id="metrics" aria-label="Invoice at a glance"></dl>
+      <div class="work-grid">
+        <div class="evidence-workspace" id="evidence-workspace">
+          <nav class="sources" aria-label="Case documents">
+            <h2>Case documents</h2>
+            <div id="sources"></div>
+            <a class="sample-link" href="./samples/invoice-case.json" download>Download case JSON</a>
+          </nav>
+          <section class="document" id="document" aria-label="Selected document"></section>
+        </div>
+        <section class="case-review" aria-labelledby="review-heading">
+          <div class="section-cap"><h2 id="review-heading">Review findings</h2><span id="finding-count"></span></div>
+          <div id="findings" class="findings"></div>
+          <section class="resolve" aria-labelledby="simulation-heading">
+            <h3 id="simulation-heading">Try resolving the case</h3>
+            <p>Apply fictional follow-up evidence.</p>
+            <div id="controls"></div>
+          </section>
+          <div class="review-actions">
+            <button class="button export" data-action="export">Export evidence pack</button>
+            <button class="button reset" data-action="reset">Reset</button>
+          </div>
+        </section>
+      </div>
+      <footer class="footer">
+        <span>All names, documents, and account references are fictional.</span>
+        <span>Rule-based browser demo · AI workflows run in Codex or Claude Code</span>
+      </footer>
+    </section>
+    <p id="error" role="alert" hidden></p>
+  </main>
+</body>
+</html>

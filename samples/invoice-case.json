@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "fictional": true,
+  "invoice": {
+    "id": "INV-2026-1174",
+    "issued": "2026-11-18",
+    "due": "2026-12-18",
+    "vendor": "Greyhaven Industrial",
+    "vendorId": "V-0184",
+    "buyer": "Meridian Works",
+    "currency": "USD",
+    "poId": "PO-2026-0842",
+    "account": "SIM-7392",
+    "item": { "sku": "KIT-205", "name": "Precision seal kit", "quantity": 100, "unitCents": 4800 }
+  },
+  "order": {
+    "id": "PO-2026-0842",
+    "date": "2026-11-10",
+    "sku": "KIT-205",
+    "quantity": 100,
+    "unitCents": 4800
+  },
+  "receipts": [
+    { "id": "GR-0801", "date": "2026-11-17", "poId": "PO-2026-0842", "sku": "KIT-205", "quantity": 80 }
+  ],
+  "vendor": {
+    "id": "V-0184",
+    "name": "Greyhaven Industrial",
+    "date": "2026-09-02",
+    "verifiedAccount": "SIM-4821",
+    "apOwner": "Vendor Operations"
+  },
+  "followUp": {
+    "receipt": { "id": "GR-0817", "date": "2026-11-21", "poId": "PO-2026-0842", "sku": "KIT-205", "quantity": 20 },
+    "confirmation": {
+      "id": "VC-0142",
+      "date": "2026-11-22",
+      "vendorId": "V-0184",
+      "account": "SIM-7392",
+      "channel": "Independent callback",
+      "approvedBy": "Vendor Operations",
+      "verified": true
+    }
+  }
+}

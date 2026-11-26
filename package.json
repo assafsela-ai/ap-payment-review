@@ -1,0 +1,15 @@
+{
+  "name": "ap-payment-review",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "review": "node scripts/review.mjs",
+    "sync:skills": "node scripts/sync-skills.mjs",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
