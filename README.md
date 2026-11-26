@@ -4,6 +4,8 @@ One supplier invoice. Two exceptions. A review record that shows what AP still n
 
 AP Payment Review is an open-source training demo for accounts payable teams. The browser and command line use the same checks. Three portable Agent Skills let Codex and Claude Code run those checks or apply the same review workflow to supplied documents.
 
+[Open the live demo](https://assafsela-ai.github.io/ap-payment-review/). It runs in your browser without an account or installation.
+
 ![Demo showing the fictional invoice and two open findings](docs/demo.png)
 
 ## Run the demo
@@ -55,6 +57,6 @@ npm run build
 npm start -- --dist
 ```
 
-The static bundle lives in `dist/` and can be served from a site root or a subdirectory. The tests check both control paths, receipt identity, account verification, report contents, and the installed Skill copies.
+The static bundle lives in `dist/` and can be served from a site root or a subdirectory. The tests check both control paths, receipt identity, account verification, report contents, and the installed Skill copies. GitHub Actions runs the tests and publishes the demo from `main`.
 
 [MIT license](LICENSE).
